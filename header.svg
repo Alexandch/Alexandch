@@ -1,0 +1,34 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1040" height="218" viewBox="0 0 1040 218" role="img" aria-labelledby="name">
+  <title id="name">Alexander — Backend development and machine learning</title>
+  <defs>
+    <linearGradient id="night"><stop stop-color="#0b1423"/><stop offset="1" stop-color="#121e37"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#344764"/></pattern>
+    <linearGradient id="line"><stop stop-color="#36efc5"/><stop offset="1" stop-color="#8997ff"/></linearGradient>
+    <circle id="node" r="7" stroke-width="3" fill="#111f36"/>
+  </defs>
+  <rect width="1040" height="218" rx="18" fill="url(#night)"/>
+  <rect x="637" y="12" width="384" height="195" fill="url(#grid)"/>
+  <g font-family="Arial">
+    <text x="45" y="64" font-family="Consolas" font-size="21" fill="#40e7c9">@Alexandch</text>
+    <text x="41" y="130" font-weight="700" font-size="64" letter-spacing="-2" fill="#f3f7ff">Alexander</text>
+    <text x="45" y="175" font-size="26" fill="#c6d6ef">Backend development &amp; machine learning</text>
+  </g>
+  <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M732 109H757C772 109 767 60 785 60H806M757 109C772 109 767 158 785 158H806" stroke="#43daca"/>
+    <g stroke="url(#line)" stroke-width="2.5">
+      <path d="M806 60L888 37L964 109L888 181L806 158L888 109L806 60M888 109H964"/>
+      <path d="M806 60L888 181M806 158L888 37" opacity=".45"/>
+    </g>
+    <g stroke="#3af0c6" fill="#0c3039">
+      <path d="M660 75V143A36 13 0 0 0 732 143V75"/>
+      <path d="M660 98A36 13 0 0 0 732 98M660 120A36 13 0 0 0 732 120"/>
+      <ellipse cx="696" cy="75" rx="36" ry="13"/>
+      <use xlink:href="#node" x="806" y="60"/><use xlink:href="#node" x="806" y="158"/>
+    </g>
+    <g stroke="#8c9aff">
+      <use xlink:href="#node" x="888" y="37"/><use xlink:href="#node" x="888" y="109"/><use xlink:href="#node" x="888" y="181"/>
+      <circle cx="964" cy="109" r="14" fill="#121e37"/>
+      <circle cx="964" cy="109" r="5" fill="#96a1ff" stroke="none"/>
+    </g>
+  </g>
+</svg>
